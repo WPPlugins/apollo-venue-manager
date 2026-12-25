@@ -1,0 +1,35 @@
+#apolvema_hours fieldset{border:1px solid #dcdcde;border-radius:6px;padding:12px;margin:12px 0;background:#f6f7f7}
+#apolvema_hours legend{padding:0 6px}
+#apolvema_hours label{display:inline-flex;flex-direction:column;gap:4px;margin:4px 12px 4px 0;vertical-align:top}
+#apolvema_details textarea{max-width:100%;min-height:48px}
+.column-apolvema_shortcode code{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:782px){#apolvema_hours label{display:flex;margin:8px 0}#apolvema_hours input,#apolvema_hours select{max-width:100%}}
+
+
+/* Native venue list: preserve WordPress filters, bulk actions and responsive rows. */
+body.post-type-apolvema_venue.edit-php .apollo-admin-list-brand{max-width:none}
+body.post-type-apolvema_venue.edit-php .apollo-admin-list-brand .apollo-admin-brand{margin:16px 0}
+body.post-type-apolvema_venue.edit-php .wrap .page-title-action{background:#181818;color:#fff;border-color:#181818;padding:6px 12px;border-radius:4px}
+body.post-type-apolvema_venue.edit-php .wrap .page-title-action:hover{background:#383838;color:#fff}
+body.post-type-apolvema_venue.edit-php .wrap .page-title-action:focus-visible{outline:2px solid #2271b1;outline-offset:3px}
+body.post-type-apolvema_venue.edit-php .wp-list-table{border:1px solid #dcdcde;border-radius:8px;box-shadow:none}
+body.post-type-apolvema_venue.edit-php .wp-list-table tbody td{padding-top:14px;padding-bottom:14px;overflow-wrap:anywhere}
+body.post-type-apolvema_venue.edit-php .wp-list-table tbody tr:hover{background:#f0f0f1}
+body.post-type-apolvema_venue.edit-php .apollo-admin-status{display:inline-block;padding:4px 8px;border-radius:4px;background:#f0f0f1;color:#3c434a;font-size:12px;font-weight:600}
+body.post-type-apolvema_venue.edit-php .apollo-admin-status-publish{background:#e5f5e9;color:#165b30}
+body.post-type-apolvema_venue.edit-php .apollo-admin-status-pending{background:#fff1d6;color:#714500}
+@media(min-width:783px){body.post-type-apolvema_venue.edit-php .column-apolvema_status{width:12%}body.post-type-apolvema_venue.edit-php .column-apolvema_shortcode{width:25%}}
+
+/* Venue-specific native editor and CSV layouts. */
+body.post-type-apolvema_venue :is(#apolvema_details,#apolvema_hours,#apolvema_exceptions,#apolvema_map) .button{min-height:36px;padding:6px 12px;line-height:22px;border-radius:4px}
+body.post-type-apolvema_venue :is(#apolvema_details,#apolvema_hours,#apolvema_exceptions,#apolvema_map) .button:not(.button-primary){background:#fff;color:#181818;border-color:#8c8f94}
+body.post-type-apolvema_venue :is(#apolvema_details,#apolvema_hours,#apolvema_exceptions,#apolvema_map) .button-primary{background:#181818;color:#fff;border-color:#181818}
+body.post-type-apolvema_venue :is(#apolvema_details,#apolvema_hours,#apolvema_exceptions,#apolvema_map) :is(button,input,select,textarea,a):focus-visible{outline:2px solid #2271b1;outline-offset:3px}
+body.post-type-apolvema_venue :is(#apolvema_details,#apolvema_hours,#apolvema_exceptions,#apolvema_map) :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]),select,textarea){max-width:100%;min-height:36px;border-radius:4px}
+.apollo-admin .avm-csv-tools{background:#fff;border:1px solid var(--apollo-admin-line);border-radius:var(--apollo-admin-radius);padding:24px;margin:16px 0}
+.apollo-admin .avm-csv-tools form{margin:16px 0}
+.apollo-admin .avm-csv-tools label{display:inline-block;margin-right:8px}
+.apollo-admin .avm-csv-tools h2{margin-top:0}
+@media(max-width:782px){.apollo-admin .avm-csv-tools{padding:16px}.apollo-admin .avm-csv-tools label{display:block;margin:8px 0}body.post-type-apolvema_venue :is(#apolvema_details,#apolvema_hours,#apolvema_exceptions,#apolvema_map) .button{min-height:44px}}
+
+.apollo-admin .avm-preview-wrap{overflow:auto;background:#f0f0f1;padding:16px;border:1px solid #dcdcde;border-radius:8px}.apollo-admin #avm-generator-preview{display:block;width:1280px;height:680px;max-width:none;background:white;border:1px solid #dcdcde;margin:0 auto}.apollo-admin .avm-preview-devices .button[aria-pressed=true]{background:#181818;color:#fff;border-color:#181818}

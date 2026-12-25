@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 54" role="img" aria-labelledby="title">
+  <title id="title">Apollo Web</title>
+  <path fill="#fff" d="M0 52 22 2h12L16 43h7l-4 9z"/>
+  <path fill="#c7ff38" d="M25 2h9l24 50H43L27 14zm6 34 14 1 4 9H28z"/>
+  <path fill="#80ad22" d="m25 2 9 0 7 15-10-4zM38 36l12 2 8 14H44z"/>
+  <text x="67" y="39" font-family="Impact, Arial Narrow, sans-serif" font-weight="900" font-size="27" fill="#fff">APOLLO <tspan fill="#c7ff38">WEB</tspan></text>
+</svg>
